@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "layered-scene-decomposition"
+version = "0.1.0"
+description = "Semantic and depth-aware decomposition of a single image into RGBA layers"
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+license = { text = "MIT" }
+dependencies = [
+    "numpy",
+    "Pillow",
+    "opencv-python",
+    "PyYAML",
+    "tqdm",
+    "matplotlib",
+    "pandas",
+    "scikit-image",
+    "psutil"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+    "mypy",
+    "ipykernel",
+    "jupyterlab"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

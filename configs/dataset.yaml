@@ -1,0 +1,14 @@
+dataset:
+  name: "MuLAn"
+  version: "1.0"
+  source: "https://huggingface.co/datasets/mulan-dataset/v1.0"
+
+inspection:
+  target_samples: 100
+  random_seed: 42
+
+paths:
+  raw: "data/raw"
+  interim: "data/interim"
+  processed: "data/processed"
+  manifests: "data/manifests"

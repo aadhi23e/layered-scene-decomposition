@@ -1,0 +1,3 @@
+# Model configuration will be added after dataset inspection.
+# We will compare scratch-trained and pretrained/fine-tuned approaches
+# in notebooks before selecting production implementations.

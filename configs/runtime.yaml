@@ -1,0 +1,16 @@
+runtime:
+  python_version: "3.14.4"
+  device: "auto"
+  mixed_precision: true
+
+  # Initial development constraints.
+  max_image_side: 512
+  batch_size: 1
+
+observability:
+  enabled: true
+  track:
+    - "inference_time_ms"
+    - "fps"
+    - "cpu_memory_mb"
+    - "gpu_memory_mb"
